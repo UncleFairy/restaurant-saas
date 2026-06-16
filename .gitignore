@@ -28,3 +28,6 @@ Thumbs.db
 
 # Prisma
 **/node_modules/.prisma
+
+# AI
+.claude
